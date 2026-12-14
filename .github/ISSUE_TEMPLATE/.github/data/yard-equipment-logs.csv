@@ -1,0 +1,9 @@
+asset_id,sector,date,status,notes
+LIFT-01,Aisle-A,2026-12-10,Pass,Mast chains and backup alarm verified
+RACK-04,Aisle-B,2026-12-10,Hold,Bent safety clip on upper cantilever arm
+LIFT-02,South-Pad,2026-12-11,Pass,Hydraulic hoses and forks within spec
+RACK-07,Aisle-C,2026-12-11,Hold,Loose steel strapping on top lumber bunk
+LIFT-03,North-Shed,2026-12-12,Pass,Tire tread and overhead guard inspected
+RACK-02,Aisle-A,2026-12-12,Pass,Anchor bolts and load capacity plaques clear 
+LIFT-04,West-Dock,2026-12-13,Hold,Slow tilt cylinder response reported
+RACK-09,Aisle-D,2026-12-13,Pass,Aisle clearance and wheel stops verified
